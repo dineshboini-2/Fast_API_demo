@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pydantic
+
+#after writing save the file
+#run it in terminal  pip install -r requirements.txt
